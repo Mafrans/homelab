@@ -1,0 +1,14 @@
+cache/
+config/cache/
+config/log/
+config/logs/
+transcodes/
+config/data/
+config/metadata/
+config/plugins/
+*.db
+*.db-shm
+*.db-wal
+*.key
+*.pfx
+*.log

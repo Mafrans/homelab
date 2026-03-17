@@ -1,0 +1,10 @@
+config/*
+!config/*.yaml
+!config/.gitignore
+!config/*.md
+config/.storage
+config/.cloud
+config/.google.token
+config/ip_bans.yaml
+config/secrets.yaml
+config/known_devices.yaml

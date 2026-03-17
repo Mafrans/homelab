@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/compose-spec/compose-spec/master/schema/compose-spec.json
+
+include:
+  - path: ../../infrastructure/postgres/compose.yml
+  - path: ../../infrastructure/redis/compose.yml
+  - path: ../../infrastructure/tailscale/compose.yml
+  # - path: ../../services/adguard-home/compose.yml
+  - path: ../../services/homeassistant/compose.yml
+  - path: ../../services/jellyfin/compose.yml
+
+services:
+  tailscale:
+    hostname: pettson
